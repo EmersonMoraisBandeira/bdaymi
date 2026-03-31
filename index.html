@@ -194,21 +194,28 @@
       position: absolute;
       object-fit: cover;
       border-radius: 16px;
-      opacity: 0.08;
+      opacity: 0.12;
       z-index: 0;
       pointer-events: none;
-      filter: grayscale(30%);
+      filter: grayscale(20%);
     }
 
-    .bg-photo-1 { width: 220px; height: 280px; top: 10%; left: -30px; transform: rotate(-8deg); }
-    .bg-photo-2 { width: 200px; height: 260px; top: 15%; right: -20px; transform: rotate(6deg); }
-    .bg-photo-3 { width: 180px; height: 240px; bottom: 10%; left: 5%; transform: rotate(4deg); }
-    .bg-photo-4 { width: 200px; height: 270px; top: 5%; right: 3%; transform: rotate(-5deg); }
-    .bg-photo-5 { width: 190px; height: 250px; bottom: 5%; left: -10px; transform: rotate(7deg); }
-    .bg-photo-6 { width: 210px; height: 280px; top: 20%; left: 2%; transform: rotate(-4deg); }
-    .bg-photo-7 { width: 180px; height: 240px; bottom: 15%; right: 0; transform: rotate(5deg); }
-    .bg-photo-8 { width: 200px; height: 260px; top: 8%; left: 50%; transform: rotate(-6deg) translateX(-50%); }
-    .bg-photo-9 { width: 190px; height: 250px; bottom: 10%; right: 5%; transform: rotate(3deg); }
+    /* Hero section photos - positioned to sides, toward center */
+    .bg-photo-1 { width: 200px; height: 260px; top: 8%; left: 5%; transform: rotate(-6deg); }
+    .bg-photo-2 { width: 190px; height: 250px; bottom: 12%; right: 5%; transform: rotate(5deg); }
+
+    /* Message section photos - spaced apart vertically, toward center */
+    .bg-photo-3 { width: 180px; height: 240px; top: 5%; left: 8%; transform: rotate(4deg); }
+    .bg-photo-4 { width: 190px; height: 250px; bottom: 5%; right: 8%; transform: rotate(-5deg); }
+    .bg-photo-5 { width: 170px; height: 230px; top: 45%; right: 3%; transform: rotate(3deg); }
+
+    /* Spotify section photos - left and right, centered horizontally */
+    .bg-photo-6 { width: 180px; height: 240px; top: 10%; left: 10%; transform: rotate(-4deg); }
+    .bg-photo-7 { width: 170px; height: 230px; bottom: 10%; right: 10%; transform: rotate(5deg); }
+
+    /* Surprise section photos - balanced, centered */
+    .bg-photo-8 { width: 180px; height: 240px; top: 10%; left: 15%; transform: rotate(-3deg); }
+    .bg-photo-9 { width: 180px; height: 240px; top: 10%; right: 15%; transform: rotate(4deg); }
 
     /* Spotify Section */
     .spotify-section {
@@ -235,6 +242,14 @@
       margin: 0 auto;
       border-radius: 16px;
       overflow: hidden;
+    }
+
+    .spotify-hint {
+      color: rgba(245, 240, 235, 0.35);
+      font-size: 12px;
+      font-weight: 300;
+      margin-top: 14px;
+      font-style: italic;
     }
 
     /* Surprise Button Section */
@@ -399,17 +414,17 @@
       }
 
       .bg-photo {
-        opacity: 0.05;
-        width: 140px !important;
-        height: 180px !important;
+        opacity: 0.08;
+        width: 130px !important;
+        height: 170px !important;
       }
     }
 
     @media (max-width: 480px) {
       .bg-photo {
-        opacity: 0.04;
-        width: 120px !important;
-        height: 160px !important;
+        opacity: 0.06;
+        width: 100px !important;
+        height: 140px !important;
       }
     }
   </style>
@@ -456,6 +471,7 @@
     <div class="spotify-embed">
       <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4mevJ3Ki58x4cQgWheMAPd?utm_source=generator&theme=0&t=112" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
     </div>
+    <p class="spotify-hint">Se o play da música não funcionar, coloca no minuto 1:52 do spotify &lt;3</p>
   </section>
 
   <div class="divider"></div>
