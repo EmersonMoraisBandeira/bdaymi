@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Aniversário, Milena!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      text-align: center;
+      max-width: 400px;
+      width: 90%;
+      animation: fadeIn 1.5s ease;
+    }
+    h1 {
+      font-size: 28px;
+      color: #ff4b7d;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 16px;
+      margin: 15px 0;
+    }
+    .photo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 15px 0;
+      border: 4px solid #ff4b7d;
+    }
+    button {
+      background: #ff4b7d;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #e8436f;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Feliz Aniversário, Milena! 🎉</h1>
+    <img src="https://via.placeholder.com/150" alt="Foto da Milena" class="photo">
+    <p>
+      Hoje é um dia especial, porque é o dia de celebrar você! ✨
+      Que sua vida seja cheia de momentos felizes, conquistas e sonhos realizados.
+    </p>
+    <p>
+      Obrigado por ser essa pessoa incrível. Que nunca faltem motivos para sorrir! 💖
+    </p>
+    <button onclick="mostrarMensagem()">Clique para uma surpresa</button>
+  </div>
+
+  <script>
+    function mostrarMensagem() {
+      alert("Milena, você é uma pessoa incrível! Nunca esqueça o quanto é especial 💖");
+    }
+  </script>
+</body>
+</html>
