@@ -200,22 +200,22 @@
       filter: grayscale(20%);
     }
 
-    /* Hero section photos - positioned to sides, toward center */
-    .bg-photo-1 { width: 200px; height: 260px; top: 8%; left: 5%; transform: rotate(-6deg); }
-    .bg-photo-2 { width: 190px; height: 250px; bottom: 12%; right: 5%; transform: rotate(5deg); }
+    /* Hero section photos - opposite corners, no overlap */
+    .bg-photo-1 { width: 160px; height: 210px; top: 5%; left: 3%; transform: rotate(-6deg); }
+    .bg-photo-2 { width: 160px; height: 210px; bottom: 8%; right: 3%; transform: rotate(5deg); }
 
-    /* Message section photos - spaced apart vertically, toward center */
-    .bg-photo-3 { width: 180px; height: 240px; top: 5%; left: 8%; transform: rotate(4deg); }
-    .bg-photo-4 { width: 190px; height: 250px; bottom: 5%; right: 8%; transform: rotate(-5deg); }
-    .bg-photo-5 { width: 170px; height: 230px; top: 45%; right: 3%; transform: rotate(3deg); }
+    /* Message section photos - 3 photos spread: top-left, mid-right, bottom-left with small sizes */
+    .bg-photo-3 { width: 140px; height: 180px; top: 2%; left: 3%; transform: rotate(4deg); }
+    .bg-photo-4 { width: 140px; height: 180px; top: 50%; right: 3%; transform: rotate(-5deg); }
+    .bg-photo-5 { width: 130px; height: 170px; bottom: 2%; left: 5%; transform: rotate(3deg); }
 
-    /* Spotify section photos - left and right, centered horizontally */
-    .bg-photo-6 { width: 180px; height: 240px; top: 10%; left: 10%; transform: rotate(-4deg); }
-    .bg-photo-7 { width: 170px; height: 230px; bottom: 10%; right: 10%; transform: rotate(5deg); }
+    /* Spotify section photos - left and right, opposite corners */
+    .bg-photo-6 { width: 150px; height: 200px; top: 5%; left: 5%; transform: rotate(-4deg); }
+    .bg-photo-7 { width: 150px; height: 200px; bottom: 5%; right: 5%; transform: rotate(5deg); }
 
-    /* Surprise section photos - balanced, centered */
-    .bg-photo-8 { width: 180px; height: 240px; top: 10%; left: 15%; transform: rotate(-3deg); }
-    .bg-photo-9 { width: 180px; height: 240px; top: 10%; right: 15%; transform: rotate(4deg); }
+    /* Surprise section photos - opposite corners */
+    .bg-photo-8 { width: 140px; height: 190px; top: 5%; left: 5%; transform: rotate(-3deg); }
+    .bg-photo-9 { width: 140px; height: 190px; bottom: 5%; right: 5%; transform: rotate(4deg); }
 
     /* Spotify Section */
     .spotify-section {
@@ -415,16 +415,30 @@
 
       .bg-photo {
         opacity: 0.08;
-        width: 130px !important;
-        height: 170px !important;
+        width: 110px !important;
+        height: 140px !important;
+      }
+
+      /* Hide third photo in message section on tablets to prevent overlap */
+      .bg-photo-5 {
+        display: none;
       }
     }
 
     @media (max-width: 480px) {
       .bg-photo {
         opacity: 0.06;
-        width: 100px !important;
-        height: 140px !important;
+        width: 90px !important;
+        height: 120px !important;
+      }
+
+      /* On small screens, keep only one photo per section */
+      .bg-photo-2,
+      .bg-photo-4,
+      .bg-photo-5,
+      .bg-photo-7,
+      .bg-photo-9 {
+        display: none;
       }
     }
   </style>
